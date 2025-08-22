@@ -1,0 +1,113 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "SRD-05VDC-SL-C"
+   (description "Relay")
+   (family "RLY")
+   (package "SRD")
+   (attribute "Datasheet Link" "http://files.microjpm.webnode.com/200001010-dda41de9e1/Songle%20Relay%20Datasheet.pdf")
+   (attribute "Manufacturer_Name" "Songle Relay")
+   (attribute "Manufacturer_Part_Number" "SRD-05VDC-SL-C")
+   (attribute "Mouser Part Number" "")
+   (attribute "Mouser Price/Stock" "")
+   (attribute "Arrow Part Number" "")
+   (attribute "Arrow Price/Stock" "")
+   (gate
+    (symbol "SRD-05VDC-SL-C")
+    (pin "1" 1 PS)
+    (pin "2" 2 PS)
+    (pin "3" 3 PS)
+    (pin "4" 4 PS)
+    (pin "5" 5 PS)
+   )
+  )
+  (symbol "SRD-05VDC-SL-C"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 300) (pt 700 300) (pt 700 -300) (pt 200 -300) (pt 200 300) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 300 500) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 300 -500) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 600 500) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 600 -500) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "SRD"
+   (units MM)
+   (layer TASM
+    (graphic
+     (stroke 0.254)
+     (path
+      (closed true)
+      (pt -1.4 7.75)
+      (pt 17.7 7.75)
+      (pt 17.7 -7.75)
+      (pt -1.4 -7.75)
+      (pt -1.4 7.75))))
+   (layer TSLK
+    (graphic
+     (stroke 0.254)
+     (path
+      (closed false)
+      (pt -1.4 7.75)
+      (pt 17.7 7.75)
+      (pt 17.7 -7.75)
+      (pt -1.4 -7.75)
+      (pt -1.4 7.75))))
+   (leg 1 (pt 0 0) (padstack 1))
+   (leg 2 (pt 2 6) (padstack 0))
+   (leg 3 (pt 2 -6) (padstack 0))
+   (leg 4 (pt 14.2 6) (padstack 0))
+   (leg 5 (pt 14.2 -6) (padstack 0))
+   (padstack 0
+    (hole 0.8)
+    (plated true)
+    (pad (layer TCOP) (round 1.3))
+    (pad (layer INNER) (round 1.3))
+    (pad (layer BCOP) (round 1.3))
+   )
+   (padstack 1
+    (hole 1.34)
+    (plated true)
+    (pad (layer TCOP) (round 1.84))
+    (pad (layer INNER) (round 1.84))
+    (pad (layer BCOP) (round 1.84))
+   )
+   (model "SRD-05VDC-SL-C.stp"
+    (euler 180 0 0)
+    (offset 8.149999618530273 0 15.039999961853027)
+   )
+  )
+ )
+)

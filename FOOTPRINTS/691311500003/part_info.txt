@@ -1,0 +1,9 @@
+Manufacturer=Würth Elektronik
+PartNumber=691311500003
+PartCategory=Connector
+PackageCategory=Other
+PinCount=3
+Version=1.4
+Released=2021-10-07 05:33:46
+Downloaded=2025-04-27 08:33:42
+3D=Y

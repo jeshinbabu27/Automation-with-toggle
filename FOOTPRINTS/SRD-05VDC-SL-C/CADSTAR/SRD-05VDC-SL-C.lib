@@ -1,0 +1,18 @@
+.SRD-05VDC-SL-C :1 ;Relay
+SRD
+*STM K
+*NGS
+*PLB 1="1" 2="2" 3="3" 4="4" 5="5"
+*MXP 5
+*DFN SRD-05VDC-SL-C
+~!Manufacturer_Name (Songle Relay)
+~!Manufacturer_Part_Number (SRD-05VDC-SL-C)
+~!Mouser Part Number (-)
+~!Mouser Price/Stock (-)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (http://files.microjpm.webnode.com/200001010-dda41de9e1/Songle%20Relay%20Datasheet.pdf)
+~!Height (-)
+~!3D_Model (SRD-05VDC-SL-C)
+SRD-05VDC-SL-C
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 

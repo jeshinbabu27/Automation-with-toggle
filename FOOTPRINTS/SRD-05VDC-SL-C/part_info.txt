@@ -1,0 +1,9 @@
+Manufacturer=Songle Relay
+PartNumber=SRD-05VDC-SL-C
+PartCategory=Relay or Contactor
+PackageCategory=Other
+PinCount=5
+Version=1.1
+Released=2017-07-07 17:05:55
+Downloaded=2025-04-27 08:13:37
+3D=Y

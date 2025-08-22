@@ -1,0 +1,18 @@
+.691311500003 :1 ;Wurth Elektronik 311 Series 5.08mm Pitch Straight Pluggable Terminal Block, PCB Header, Through Hole, 3 Way
+"691311500003"
+*STM J
+*NGS
+*PLB 1="1" 2="2" 3="3"
+*MXP 3
+*DFN 691311500003
+~!Manufacturer_Name (Wurth Elektronik)
+~!Manufacturer_Part_Number (691311500003)
+~!Mouser Part Number (710-691311500003)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/691311500003?qs=E2PpAYvlWVtXlFUgxHipRg%3D%3D)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (http://katalog.we-online.de/em/datasheet/6913115000xx.pdf)
+~!Height (12.2mm)
+~!3D_Model (691311500003)
+"691311500003"
+1.1!U 2.1!U 3.1!U 

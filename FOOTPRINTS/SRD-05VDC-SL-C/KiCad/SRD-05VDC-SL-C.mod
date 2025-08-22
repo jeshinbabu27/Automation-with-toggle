@@ -1,0 +1,62 @@
+PCBNEW-LibModule-V1  2025-04-27 08:13:37
+# encoding utf-8
+Units mm
+$INDEX
+SRD
+$EndINDEX
+$MODULE SRD
+Po 0 0 0 15 680dd921 00000000 ~~
+Li SRD
+Cd SRD
+Kw Relay or Contactor
+Sc 0
+At STD
+AR 
+Op 0 0 0
+T0 0.904 0.247 1.27 1.27 0 0.254 N V 21 N "K**"
+T1 0.904 0.247 1.27 1.27 0 0.254 N I 21 N "SRD"
+DS -1.4 -7.75 17.7 -7.75 0.254 24
+DS 17.7 -7.75 17.7 7.75 0.254 24
+DS 17.7 7.75 -1.4 7.75 0.254 24
+DS -1.4 7.75 -1.4 -7.75 0.254 24
+DS -1.4 -7.75 17.7 -7.75 0.254 21
+DS 17.7 -7.75 17.7 7.75 0.254 21
+DS 17.7 7.75 -1.4 7.75 0.254 21
+DS -1.4 7.75 -1.4 -7.75 0.254 21
+$PAD
+Po 0 0
+Sh "1" C 1.84 1.84 0 0 900
+Dr 1.34 0 0
+At STD N 00E0FFFF
+Ne 0 ""
+$EndPAD
+$PAD
+Po 2 -6
+Sh "2" C 1.3 1.3 0 0 900
+Dr 0.8 0 0
+At STD N 00E0FFFF
+Ne 0 ""
+$EndPAD
+$PAD
+Po 2 6
+Sh "3" C 1.3 1.3 0 0 900
+Dr 0.8 0 0
+At STD N 00E0FFFF
+Ne 0 ""
+$EndPAD
+$PAD
+Po 14.2 -6
+Sh "4" C 1.3 1.3 0 0 900
+Dr 0.8 0 0
+At STD N 00E0FFFF
+Ne 0 ""
+$EndPAD
+$PAD
+Po 14.2 6
+Sh "5" C 1.3 1.3 0 0 900
+Dr 0.8 0 0
+At STD N 00E0FFFF
+Ne 0 ""
+$EndPAD
+$EndMODULE SRD
+$EndLIBRARY

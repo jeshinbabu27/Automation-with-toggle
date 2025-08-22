@@ -1,0 +1,222 @@
+
+(kicad_symbol_lib (version 20211014) (generator kicad_symbol_editor)
+  (symbol "G3MB-202P" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "K" (id 0) (at -4.45974 15.8839 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Value" "G3MB-202P" (id 1) (at -4.45107 -6.98783 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Footprint" "G3MB-202P:RELAY_G3MB-202P" (id 2) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MF" "Omron Automation" (id 4) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MAXIMUM_PACKAGE_HEIGHT" "20.5mm" (id 5) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Package" "SIP-4 Omron Automation" (id 6) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Price" "None" (id 7) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Check_prices" "https://www.snapeda.com/parts/G3MB-202P/Omron/view-part/?ref=eda" (id 8) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "STANDARD" "Manufacturer Recommendations" (id 9) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "PARTREV" "J091-E1-1A" (id 10) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "SnapEDA_Link" "https://www.snapeda.com/parts/G3MB-202P/Omron/view-part/?ref=snap" (id 11) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MP" "G3MB-202P" (id 12) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Description" "\n                        \n                            Solid State  SPST-NO (1 Form A) 4-SIP\n                        \n" (id 13) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Availability" "Not in stock" (id 14) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MANUFACTURER" "Omron Automation and Safety" (id 15) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (symbol "G3MB-202P_0_0"
+      (polyline
+        (pts (xy -2.54 2.54) (xy -2.54 -2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -12.7 -2.54) (xy -12.7 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -12.7 0.0) (xy -12.7 2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -12.7 2.54) (xy -5.08 2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -5.08 2.54) (xy -2.54 2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 2.54) (xy 2.54 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 0.0) (xy 2.54 -2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 12.7 -2.54) (xy 12.7 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 12.7 0.0) (xy 12.7 2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 12.7 2.54) (xy 2.54 2.54)) (stroke (width 0.254))
+      )
+      (text "INPUT" (at -10.1712 -0.635703 0)
+        (effects (font (size 1.27141 1.27141)) (justify bottom left))
+      )
+      (text "LOAD" (at 5.7234 -0.635934 0)
+        (effects (font (size 1.27187 1.27187)) (justify bottom left))
+      )
+      (polyline
+        (pts (xy -5.08 2.54) (xy -5.08 5.08)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -5.08 5.08) (xy -8.89 5.08)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -12.7 0.0) (xy -15.24 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 0.0) (xy 0.0 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.0 0.0) (xy 0.0 5.08)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.0 5.08) (xy 3.81 5.08)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 12.7 0.0) (xy 15.24 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -8.89 5.715) (xy -8.89 4.445)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -8.89 4.445) (xy -11.43 4.445)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -11.43 4.445) (xy -11.43 5.715)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -11.43 5.715) (xy -10.16 5.715)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -10.16 5.715) (xy -8.89 5.715)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -13.97 4.445) (xy -15.24 4.445)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -15.24 4.445) (xy -16.51 4.445)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -16.51 5.715) (xy -15.24 5.715)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -15.24 5.715) (xy -13.97 5.715)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -13.97 5.715) (xy -13.97 4.445)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -15.24 4.445) (xy -15.24 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 3.81 5.715) (xy 3.81 4.445)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 3.81 4.445) (xy 6.35 4.445)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 6.35 4.445) (xy 6.35 5.715)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 6.35 5.715) (xy 5.08 5.715)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 5.08 5.715) (xy 3.81 5.715)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 13.97 4.445) (xy 15.24 4.445)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 15.24 4.445) (xy 16.51 4.445)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 16.51 5.715) (xy 15.24 5.715)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 15.24 5.715) (xy 13.97 5.715)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 13.97 5.715) (xy 13.97 4.445)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 15.24 4.445) (xy 15.24 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -15.24 7.62) (xy -15.24 5.715)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -10.16 7.62) (xy -10.16 5.715)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 5.08 7.62) (xy 5.08 5.715)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 15.24 7.62) (xy 15.24 5.715)) (stroke (width 0.254))
+      )
+      (rectangle (start -16.51 -5.82083333333) (end 16.51 2.43416666667)
+        (stroke (width 0.254)) (fill (type background))
+      )
+      (pin passive line (at 15.24 12.7 270.0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 5.08 12.7 270.0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin input line (at -10.16 12.7 270.0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin input line (at -15.24 12.7 270.0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+    )
+  )
+)
